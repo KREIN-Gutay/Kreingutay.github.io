@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Krein Gutay | Web Systems Portfolio</title>
+<title>Krein Gutay | Portfolio</title>
 
 <style>
 
@@ -15,162 +15,169 @@
 }
 
 body{
-    background:linear-gradient(135deg,#0f172a,#1e3a8a,#2563eb);
-    min-height:100vh;
+    background:#f5f9ff;
+}
+
+header{
+    background:linear-gradient(135deg,#0a4db3,#2563eb);
     color:white;
-}
-
-.header{
+    padding:60px 20px;
     text-align:center;
-    padding:50px 20px;
 }
 
-.header h1{
+header h1{
     font-size:3rem;
-    margin-bottom:10px;
 }
 
-.header p{
-    color:#dbeafe;
-    font-size:1.1rem;
+header p{
+    margin-top:10px;
+    opacity:.9;
 }
 
 .container{
-    max-width:1000px;
+    width:90%;
     margin:auto;
-    padding:20px;
+    padding:40px 0;
 }
 
-.grid{
-    display:grid;
-    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+.activities{
+    display:flex;
     gap:20px;
+    overflow-x:auto;
+    padding-bottom:20px;
+}
+
+.activities::-webkit-scrollbar{
+    height:8px;
+}
+
+.activities::-webkit-scrollbar-thumb{
+    background:#2563eb;
+    border-radius:20px;
 }
 
 .card{
-    background:rgba(255,255,255,0.1);
-    backdrop-filter:blur(10px);
+    min-width:280px;
+    background:white;
     border-radius:15px;
     padding:25px;
-    transition:0.3s;
-    border:1px solid rgba(255,255,255,0.2);
+    box-shadow:0 5px 20px rgba(0,0,0,.08);
+    transition:.3s;
 }
 
 .card:hover{
     transform:translateY(-8px);
-    background:rgba(255,255,255,0.15);
 }
 
 .card h3{
+    color:#2563eb;
     margin-bottom:10px;
 }
 
 .card p{
-    color:#cbd5e1;
-    margin-bottom:15px;
+    color:#666;
+    margin-bottom:20px;
 }
 
 .btn{
     display:inline-block;
     padding:10px 18px;
-    background:#3b82f6;
+    background:#2563eb;
     color:white;
     text-decoration:none;
     border-radius:8px;
-    font-weight:bold;
 }
 
 .btn:hover{
-    background:#60a5fa;
+    background:#1d4ed8;
 }
 
-.footer{
+footer{
     text-align:center;
-    padding:40px;
-    color:#cbd5e1;
+    padding:30px;
+    color:#777;
 }
 
 </style>
 </head>
-
 <body>
 
-<div class="header">
-    <h1>💙 Krein Gutay</h1>
+<header>
+    <h1>Krein Gutay</h1>
     <p>Web Systems 2 Activities Portfolio</p>
-</div>
+</header>
 
 <div class="container">
 
-<div class="grid">
+<div class="activities">
 
 <div class="card">
 <h3>Assignment 2</h3>
-<p>Web Systems Assignment 2</p>
-<a class="btn" href="https://github.com/KREIN-Gutay/GUTAY_ASSIGNMENT_2" target="_blank">View Repository</a>
+<p>Web Systems Assignment</p>
+<a class="btn" href="https://github.com/KREIN-Gutay/GUTAY_ASSIGNMENT_2" target="_blank">Open</a>
 </div>
 
 <div class="card">
 <h3>Assignment 3</h3>
-<p>Web Systems Assignment 3</p>
-<a class="btn" href="https://github.com/KREIN-Gutay/Assignment3" target="_blank">View Repository</a>
+<p>Web Systems Assignment</p>
+<a class="btn" href="https://github.com/KREIN-Gutay/Assignment3" target="_blank">Open</a>
 </div>
 
 <div class="card">
 <h3>Activity 5</h3>
 <p>WEBSYS2 Activity</p>
-<a class="btn" href="https://github.com/KREIN-Gutay/WEBSYS2" target="_blank">View Repository</a>
+<a class="btn" href="https://github.com/KREIN-Gutay/WEBSYS2" target="_blank">Open</a>
 </div>
 
 <div class="card">
 <h3>Activity 6</h3>
 <p>Websys Activity</p>
-<a class="btn" href="https://github.com/KREIN-Gutay/Websys" target="_blank">View Repository</a>
+<a class="btn" href="https://github.com/KREIN-Gutay/Websys" target="_blank">Open</a>
 </div>
 
 <div class="card">
-<h3>Activity 7 - Finals</h3>
+<h3>Activity 7</h3>
 <p>Final Activity</p>
-<a class="btn" href="https://github.com/KREIN-Gutay/Websys2-Final-Activity" target="_blank">View Repository</a>
+<a class="btn" href="https://github.com/KREIN-Gutay/Websys2-Final-Activity" target="_blank">Open</a>
 </div>
 
 <div class="card">
-<h3>Activity 8 - Finals</h3>
+<h3>Activity 8</h3>
 <p>Using ORM</p>
-<a class="btn" href="https://github.com/KREIN-Gutay/FINALS-ACTIVITY-USING-ORM" target="_blank">View Repository</a>
+<a class="btn" href="https://github.com/KREIN-Gutay/FINALS-ACTIVITY-USING-ORM" target="_blank">Open</a>
 </div>
 
 <div class="card">
-<h3>Activity 9 - Finals</h3>
-<p>File Upload System</p>
-<a class="btn" href="https://github.com/KREIN-Gutay/fileupload" target="_blank">View Repository</a>
+<h3>Activity 9</h3>
+<p>File Upload</p>
+<a class="btn" href="https://github.com/KREIN-Gutay/fileupload" target="_blank">Open</a>
 </div>
 
 <div class="card">
 <h3>Activity 10</h3>
-<p>QR Code Activity</p>
-<a class="btn" href="https://github.com/KREIN-Gutay/ACTIVITYQR" target="_blank">View Repository</a>
+<p>QR Activity</p>
+<a class="btn" href="https://github.com/KREIN-Gutay/ACTIVITYQR" target="_blank">Open</a>
 </div>
 
 <div class="card">
-<h3>Activity 11 - Finals</h3>
-<p>QR Code for Student Data</p>
-<a class="btn" href="https://github.com/KREIN-Gutay/Final-Assignment-QRCode-for-Student-data" target="_blank">View Repository</a>
+<h3>Activity 11</h3>
+<p>Student QR Data</p>
+<a class="btn" href="https://github.com/KREIN-Gutay/Final-Assignment-QRCode-for-Student-data" target="_blank">Open</a>
 </div>
 
 <div class="card">
-<h3>Activity 12 - Finals</h3>
+<h3>Activity 12</h3>
 <p>Sales Dashboard</p>
-<a class="btn" href="https://github.com/KREIN-Gutay/Activity-SalesDashBoard" target="_blank">View Repository</a>
+<a class="btn" href="https://github.com/KREIN-Gutay/Activity-SalesDashBoard" target="_blank">Open</a>
 </div>
 
 </div>
 
 </div>
 
-<div class="footer">
-    © 2026 Krein Gutay | Web Systems Portfolio
-</div>
+<footer>
+    Pangasinan State University • BS Information Technology
+</footer>
 
 </body>
 </html>
